@@ -11,6 +11,7 @@
 - Follow the existing TanStack file-based routing conventions in `src/routes/`.
 - Keep reusable interface elements in `src/components/`.
 - Keep shared helpers in `src/lib/`.
+- Keep demo homepage previews as captured image asset pointers, not embedded live sites, so the gallery loads independently of external hosts.
 - Configure Nitro's output root as `dist` so the build matches Lovable's deployment directory requirement.
 
 ## Environment and security
